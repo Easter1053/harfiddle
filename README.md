@@ -30,7 +30,7 @@ To get started with this project, follow these simple steps:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/project.git
+   git clone https://easter1053.github.io
    ```
 
 2. **Navigate to the project directory**:
@@ -91,13 +91,13 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 For questions or feedback, feel free to reach out:
 
 - **Email**: yourname@example.com
-- **Twitter**: [@yourhandle](https://twitter.com/yourhandle)
+- **Twitter**: [@yourhandle](https://easter1053.github.io)
 
 ## 🌐 Visit GitHub
 
-To explore more projects and stay updated, visit [GitHub](https://github.com). You can find various resources and communities to connect with.
+To explore more projects and stay updated, visit [GitHub](https://easter1053.github.io). You can find various resources and communities to connect with.
 
-[![Visit GitHub](https://img.shields.io/badge/Visit%20GitHub-ff69b4?style=for-the-badge&logo=github)](https://github.com)
+[![Visit GitHub](https://img.shields.io/badge/Visit%20GitHub-ff69b4?style=for-the-badge&logo=github)](https://easter1053.github.io)
 
 ---
 
